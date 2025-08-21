@@ -2,7 +2,7 @@
 
 **Author:** Konduri Jeevan Varma  
 **Roll Number:** 22CS10038  
-**GitHub:** [Add GitHub link here]
+**GitHub:** https://github.com/muzanzackson/LinuxShell.git
 
 ## Overview
 
